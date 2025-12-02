@@ -1,0 +1,78 @@
+body {
+  font-family: "Sono", sans-serif;
+  background-color: #efeeee;
+  height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.pricing-container {
+  display: flex;
+  gap: 30px;
+  padding: 20px;
+}
+
+.pricing-plan {
+  background-color: white;
+  width: 280px;
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+  transition: transform 0.2s;
+}
+
+.pricing-plan:hover {
+  background-color: aqua;
+}
+
+.plan-title {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.plan-price {
+  font-size: 40px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.plan-features {
+  list-style: none;
+  margin: 0 0 30px 0;
+  text-align: center;
+}
+
+.plan-features li {
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+.plan-button {
+  background-color: #ff6600;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  font-weight: 700;
+  transition: background-color 0.2s;
+}
+
+.plan-button:hover {
+  background-color: #dd5901;
+}
+
+@media (max-width: 900px) {
+  .pricing-container {
+    flex-direction: column;
+    align-items: center;
+  }
+  .pricing-plan {
+    width: 80%;
+    max-width: 400px;
+  }
+}
